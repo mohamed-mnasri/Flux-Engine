@@ -1,0 +1,51 @@
+vehicle_id,vehicle_model,engine_type,region,daily_km
+FLT-0001,Hyundai Ioniq 5,EV,UK,78.3
+FLT-0002,Rivian EDV,EV,ME,351.2
+FLT-0003,Ford Transit Custom,ICE,FR,164.0
+FLT-0004,Mercedes Sprinter,ICE,UK,338.5
+FLT-0005,Renault Zoe,EV,UK,147.4
+FLT-0006,Rivian EDV,EV,FR,350.5
+FLT-0007,Peugeot 208,ICE,FR,146.6
+FLT-0008,Nissan Juke,ICE,US,171.0
+FLT-0009,Tesla Model 3,EV,UK,74.3
+FLT-0010,Ford E-Transit,EV,FR,359.1
+FLT-0011,Toyota Corolla,ICE,FR,149.7
+FLT-0012,Ford Transit Custom,ICE,FR,223.4
+FLT-0013,Peugeot 208,ICE,FR,195.4
+FLT-0014,Mercedes Sprinter,ICE,UK,319.7
+FLT-0015,Nissan Juke,ICE,FR,58.9
+FLT-0016,Mercedes Sprinter,ICE,US,426.9
+FLT-0017,Mercedes Sprinter,ICE,TN,309.3
+FLT-0018,Peugeot 208,ICE,FR,194.4
+FLT-0019,Nissan Juke,ICE,FR,130.5
+FLT-0020,BMW M3,ICE,TN,62.7
+FLT-0021,Mercedes Sprinter,ICE,US,331.4
+FLT-0022,Nissan Juke,ICE,FR,156.7
+FLT-0023,Toyota Corolla,ICE,US,79.8
+FLT-0024,Ford Transit Custom,ICE,ME,351.8
+FLT-0025,Nissan Leaf,EV,US,189.9
+FLT-0026,Mercedes Sprinter,ICE,UK,332.3
+FLT-0027,Mercedes Sprinter,ICE,UK,285.6
+FLT-0028,BMW M3,ICE,US,34.9
+FLT-0029,Nissan Juke,ICE,FR,113.2
+FLT-0030,Ford Transit Custom,ICE,UK,305.1
+FLT-0031,Hyundai Ioniq 5,EV,FR,91.8
+FLT-0032,Ford Transit Custom,ICE,TN,362.3
+FLT-0033,Ford E-Transit,EV,FR,237.4
+FLT-0034,Peugeot 208,ICE,ME,101.8
+FLT-0035,Ford Transit Custom,ICE,ME,164.2
+FLT-0036,Mercedes Sprinter,ICE,UK,391.3
+FLT-0037,Peugeot 208,ICE,ME,146.1
+FLT-0038,Toyota Corolla,ICE,ME,196.9
+FLT-0039,Ford E-Transit,EV,FR,171.3
+FLT-0040,Mercedes Sprinter,ICE,US,409.1
+FLT-0041,Mercedes Sprinter,ICE,FR,437.0
+FLT-0042,Mercedes Sprinter,ICE,ME,425.8
+FLT-0043,Ford Transit Custom,ICE,FR,339.9
+FLT-0044,Ford Transit Custom,ICE,UK,297.2
+FLT-0045,Ford Transit Custom,ICE,US,391.2
+FLT-0046,Peugeot 208,ICE,UK,183.8
+FLT-0047,BMW M3,ICE,FR,30.7
+FLT-0048,Peugeot 208,ICE,FR,129.3
+FLT-0049,Mercedes Sprinter,ICE,US,226.6
+FLT-0050,Nissan Juke,ICE,ME,106.0
